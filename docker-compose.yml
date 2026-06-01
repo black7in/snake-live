@@ -1,0 +1,5 @@
+services:
+  snake:
+    build: .
+    restart: always
+    env_file: .env
